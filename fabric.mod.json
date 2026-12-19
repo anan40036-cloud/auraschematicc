@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "auraschem",
+  "version": "1.0.0",
+  "name": "Aura Schem",
+  "description": "Tự đặt block theo danh sách tọa độ JSON khi người chơi ở gần.",
+  "authors": ["you"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": { "client": ["com.example.auraschem.AuraSchemMod"] },
+  "depends": {
+    "fabricloader": ">=0.17.2",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
